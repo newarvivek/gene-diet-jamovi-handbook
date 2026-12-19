@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this handbook or its practice dataset, please cite it as below."
+title: "Gene–Diet Interaction Analysis in Jamovi: A Practical Handbook"
+type: dataset
+authors:
+  - family-names: Newar
+    given-names: Vivek
+    orcid: "https://orcid.org/0000-0003-3111-8020"
+    affiliation: "Dept. of Nutrigenetics, Institute of Translational Health Science, Rayat Bahra University, Punjab"
+version: "1.0.0"
+date-released: "2026-12-19"
+license: CC-BY-4.0
+keywords:
+  - Jamovi
+  - nutrigenetics
+  - gene-diet interaction
+  - FTO
+  - statistics education
+  - regression
+  - ANOVA
+abstract: >-
+  A step-by-step handbook for MSc and PhD students on analysing nutrigenetics
+  data in Jamovi, covering chi-square, t-tests, one-way and two-way ANOVA,
+  multiple linear regression and binomial logistic regression, with a
+  synthetic practice dataset of 1,200 participants. Developed with the
+  assistance of an AI model (Claude, Anthropic) and reviewed by the author.

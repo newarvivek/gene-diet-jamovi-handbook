@@ -1,0 +1,38 @@
+Variable,Jamovi data type,Description,Units / levels,Missing (n)
+ParticipantID,ID,Unique participant code (NG0001-NG1200),-,0
+Sex,Nominal,Biological sex,Male / Female,0
+Age_years,Continuous,Age at enrolment,years (25-70),0
+Region,Nominal,Place of residence,Urban / Rural,0
+Physical_Activity,Ordinal,Self-reported physical activity level,Sedentary / Moderately active / Active,0
+Smoking,Nominal,Smoking status,Never / Former / Current,0
+Family_History_T2D,Nominal,Parent or sibling with type 2 diabetes,No / Yes,0
+FTO_rs9939609,Nominal,"Genotype at FTO rs9939609 (A = risk allele, T = other allele)",TT / TA / AA,0
+Risk_Allele_Count,Continuous (0/1/2),Number of A alleles - additive genetic model,"0 = TT, 1 = TA, 2 = AA",0
+Dominant_Model,Nominal,Dominant model: any A allele vs none,A carrier (TA+AA) / Non-carrier (TT),0
+Recessive_Model,Nominal,Recessive model: two A alleles vs fewer,AA / TT+TA,0
+Energy_kcal,Continuous,Total daily energy intake,kcal/day,0
+Carbohydrate_g,Continuous,Daily carbohydrate intake,g/day,0
+Protein_g,Continuous,Daily protein intake,g/day,0
+Fat_g,Continuous,Daily fat intake,g/day,0
+Fibre_g,Continuous,Daily dietary fibre intake,g/day,22
+Fat_Energy_pct,Continuous,Share of daily energy from fat,% of energy,0
+Fat_Intake_Group,Ordinal,Fat intake grouped by % energy from fat,Low fat (<25%) / Moderate fat (25-32%) / High fat (>32%),0
+Height_cm,Continuous,Standing height,cm,0
+Weight_kg,Continuous,Body weight,kg,0
+BMI,Continuous,Body mass index = weight / height squared,kg/m2,0
+BMI_Category_Asian,Ordinal,BMI category using Asian-Indian cut-offs,Underweight <18.5 / Normal 18.5-22.9 / Overweight 23-24.9 / Obese >=25,0
+Obese_Asian,Nominal,Obese by Asian-Indian cut-off (BMI >= 25),No / Yes,0
+Waist_cm,Continuous,Waist circumference,cm,34
+Hip_cm,Continuous,Hip circumference,cm,47
+Waist_Hip_Ratio,Continuous,Waist divided by hip,ratio,79
+SBP_mmHg,Continuous,Systolic blood pressure,mmHg,0
+DBP_mmHg,Continuous,Diastolic blood pressure,mmHg,0
+Fasting_Glucose_mgdl,Continuous,Fasting plasma glucose,mg/dL,0
+HbA1c_pct,Continuous,Glycated haemoglobin,%,66
+Fasting_Insulin_uIUml,Continuous,Fasting serum insulin,uIU/mL,88
+HOMA_IR,Continuous,Insulin resistance index = glucose (mg/dL) x insulin / 405,index,88
+Total_Cholesterol_mgdl,Continuous,Total cholesterol,mg/dL,0
+Triglycerides_mgdl,Continuous,Serum triglycerides,mg/dL,0
+HDL_mgdl,Continuous,HDL cholesterol,mg/dL,0
+LDL_mgdl,Continuous,LDL cholesterol,mg/dL,23
+T2D,Nominal,Type 2 diabetes status,No / Yes,0
