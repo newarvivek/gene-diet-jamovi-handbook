@@ -7,7 +7,9 @@ authors:
     given-names: Vivek
     orcid: "https://orcid.org/0000-0003-3111-8020"
     affiliation: "Dept. of Nutrigenetics, Institute of Translational Health Science, Rayat Bahra University, Punjab"
-version: "1.0.0"
+version: "1.0.1"
+doi: 10.5281/zenodo.25420474
+repository-code: "https://github.com/newarvivek/gene-diet-jamovi-handbook"
 date-released: "2026-12-19"
 license: CC-BY-4.0
 keywords:
@@ -24,3 +26,15 @@ abstract: >-
   multiple linear regression and binomial logistic regression, with a
   synthetic practice dataset of 1,200 participants. Developed with the
   assistance of an AI model (Claude, Anthropic) and reviewed by the author.
+preferred-citation:
+  type: book
+  title: "Gene–Diet Interaction Analysis in Jamovi: A Practical Handbook"
+  authors:
+    - family-names: Newar
+      given-names: Vivek
+      orcid: "https://orcid.org/0000-0003-3111-8020"
+  edition: "1st ed."
+  year: 2026
+  publisher:
+    name: Zenodo
+  doi: 10.5281/zenodo.25420474

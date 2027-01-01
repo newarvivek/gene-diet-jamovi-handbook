@@ -45,12 +45,12 @@ cols = list(cbd.Variable)
 df = df[cols]
 df.to_csv("data/NutriGen_Teaching_Dataset_n1200.csv", index=False)
 with pd.ExcelWriter("data/NutriGen_Teaching_Dataset_n1200.xlsx") as w:
-    df.to_excel(w, "Data", index=False)
-    cbd.to_excel(w, "Codebook", index=False)
+    df.to_excel(w, sheet_name="Data", index=False)
+    cbd.to_excel(w, sheet_name="Codebook", index=False)
     pd.DataFrame({"Note":[
       "SYNTHETIC TEACHING DATASET - every value was computer-generated. It does not describe real people.",
       "Built for the handbook 'Gene-Diet Interaction Analysis in Jamovi'. Relationships were built in on purpose so each test has something to show.",
       "Jamovi opens the first sheet (Data). Set data types as listed in the Codebook sheet before analysing.",
-      "Blank cells are missing values (insulin, HOMA-IR, waist, hip, WHR, HbA1c, LDL, fibre)."]}).to_excel(w, "README", index=False)
+      "Blank cells are missing values (insulin, HOMA-IR, waist, hip, WHR, HbA1c, LDL, fibre)."]}).to_excel(w, sheet_name="README", index=False)
 cbd.to_csv("data/codebook.csv", index=False)
 print(cbd.to_string())
